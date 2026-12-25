@@ -5,7 +5,10 @@ title: Terms of Service — Symphony of the Four
 # Terms of Service
 
 These terms apply to **Symphony of the Four**, published by **Verlen** ("we"). By playing you
-agree to them. Effective date: 25 October 2026.
+agree to them. Effective date: 26 December 2026.
+
+Version 1.0 has no guilds, no ranked battles against other players and no open store. What these
+terms say about them applies from the version that brings them.
 
 ## Who can play
 
@@ -16,8 +19,8 @@ you need a parent's or guardian's permission to play and to make purchases.
 
 The game is free to play. We license it to you for personal, non-commercial use; it is not sold
 to you, and you may not copy, resell or republish it or its content. Your progress is tied to an
-anonymous account created on your device; you can link it to an Apple or Google sign-in to
-restore it elsewhere. You are responsible for keeping your device and linked sign-in secure.
+anonymous account created on your device. Where the game offers it, you can link that account to an
+Apple or Google sign-in. You are responsible for keeping your device and linked sign-in secure.
 
 One person, one account. You may not sell, buy, share or transfer accounts, and you may not
 trade in-game items or currency for real money. Creating accounts to trade ranked wins with
@@ -25,8 +28,9 @@ yourself or with others (collusion) is not allowed.
 
 ## Purchases
 
-Some items cost real money and are sold through the Apple App Store or Google Play under their
-terms. Gems, cards and passes are licences to use content inside the game, not property, and
+The in-game store is not open in version 1.0. Once it is, some items cost real money and are sold
+through the Apple App Store or Google Play under their terms. Gems, cards and passes are licences to
+use content inside the game, not property, and
 have no cash value. A monthly card runs for 30 days from purchase and buying it again extends it.
 A season pass covers the current season; buying it again while it is held covers the next season.
 Refunds are handled by the store you bought from. Nothing in the game is a paid random reward.
@@ -43,8 +47,8 @@ Do not:
 - advertise or sell anything in names or guild messages;
 - create or join guilds built on hate against any group.
 
-Ranked battles are verified by our service; results it cannot verify are not credited, and
-repeated anomalies can lead to a ranking restriction or account closure.
+Where our service checks a ranked battle, a result it cannot verify is not credited, and repeated
+anomalies can lead to a ranking restriction or account closure.
 
 ## Content you create
 
@@ -76,8 +80,9 @@ protected by law. Third-party assets are used under their licences.
 
 ## Ending your account
 
-You can delete your account in **Settings → Account → Delete my data**. We may close accounts that
-break these terms. Deletion is permanent and unspent purchases are not refunded by us.
+You can delete your progress in **Settings → Account → Delete my data**; the
+[Privacy Policy](privacy) says how to have the account record deleted as well. We may close accounts
+that break these terms. Deletion is permanent and unspent purchases are not refunded by us.
 
 ## Liability
 
